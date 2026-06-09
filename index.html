@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="wallpaper-1">
+    <main class="app-shell">
+      <section class="calculator" aria-label="Calculator">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Calculator</p>
+            <h1>Smart Desk</h1>
+          </div>
+          <button class="icon-button" id="wallpaperToggle" type="button" aria-label="Change wallpaper" title="Change wallpaper" aria-expanded="false">
+            <span aria-hidden="true">◐</span>
+          </button>
+        </header>
+
+        <section class="display-panel" aria-live="polite">
+          <div class="history" id="history">&nbsp;</div>
+          <div class="display" id="display">0</div>
+        </section>
+
+        <div class="mode-switch" role="tablist" aria-label="Calculator mode">
+          <button class="mode-button active" id="normalMode" type="button" role="tab" aria-selected="true">Normal</button>
+          <button class="mode-button" id="scientificMode" type="button" role="tab" aria-selected="false">Scientific</button>
+        </div>
+
+        <section class="keypad scientific-hidden" id="keypad" aria-label="Calculator keys">
+          <button class="key function scientific-key" data-action="fn" data-value="sin">sin</button>
+          <button class="key function scientific-key" data-action="fn" data-value="cos">cos</button>
+          <button class="key function scientific-key" data-action="fn" data-value="tan">tan</button>
+          <button class="key function scientific-key" data-action="fn" data-value="log">log</button>
+          <button class="key function scientific-key" data-action="fn" data-value="ln">ln</button>
+          <button class="key function scientific-key" data-action="constant" data-value="π">π</button>
+          <button class="key function scientific-key" data-action="constant" data-value="e">e</button>
+          <button class="key function scientific-key" data-action="operator" data-value="^">xʸ</button>
+          <button class="key function scientific-key" data-action="unary" data-value="sqrt">√</button>
+          <button class="key function scientific-key" data-action="unary" data-value="square">x²</button>
+          <button class="key function scientific-key" data-action="paren" data-value="(">(</button>
+          <button class="key function scientific-key" data-action="paren" data-value=")">)</button>
+
+          <button class="key utility" data-action="clear">AC</button>
+          <button class="key utility" data-action="backspace">⌫</button>
+          <button class="key utility" data-action="percent">%</button>
+          <button class="key operator" data-action="operator" data-value="/">÷</button>
+
+          <button class="key" data-action="number" data-value="7">7</button>
+          <button class="key" data-action="number" data-value="8">8</button>
+          <button class="key" data-action="number" data-value="9">9</button>
+          <button class="key operator" data-action="operator" data-value="*">×</button>
+
+          <button class="key" data-action="number" data-value="4">4</button>
+          <button class="key" data-action="number" data-value="5">5</button>
+          <button class="key" data-action="number" data-value="6">6</button>
+          <button class="key operator" data-action="operator" data-value="-">−</button>
+
+          <button class="key" data-action="number" data-value="1">1</button>
+          <button class="key" data-action="number" data-value="2">2</button>
+          <button class="key" data-action="number" data-value="3">3</button>
+          <button class="key operator" data-action="operator" data-value="+">+</button>
+
+          <button class="key" data-action="sign">±</button>
+          <button class="key" data-action="number" data-value="0">0</button>
+          <button class="key" data-action="decimal">.</button>
+          <button class="key equals" data-action="equals">=</button>
+        </section>
+      </section>
+
+      <aside class="wallpaper-panel" id="wallpaperPanel" aria-label="Wallpaper choices">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Look</p>
+            <h2>Wallpapers</h2>
+          </div>
+          <button class="text-button" id="closeWallpapers" type="button">Done</button>
+        </div>
+        <div class="wallpaper-grid" id="wallpaperGrid"></div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
